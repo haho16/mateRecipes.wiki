@@ -1,0 +1,59 @@
+## Fermented Club Mate - PIF'17 experiments & recipes
+
+![Gingucha and the rest](/home/aliceinwonderland/Desktop/mate/Pics/bottles.jpg)
+
+Thanks to our fermentation connosseur Dario and the great collaboration of Kristijan, Mojca, Craig, Lio, Lava, Denisa, Ahac & Klemer, we had plenty of fruitful experiments with making naturally carbonated Club Mate. In fact, already coming to the camp, Dario welcomed me with some kombucha-fermented mate - fresh and well carbonated, but more kombucha-like than mate. Great first sign that we will have some fruitful PIF fermentation.
+
+This was our fementation pallitra. 
+
+![Our cultures: kefir, kombucha yeast, ginger bug & whey](/home/aliceinwonderland/Desktop/mate/Pics/cultures.jpg)
+
+### Day 0
+
+Already with our arrival at Soca valley, we brewed 15l of mate tea, following a simple recipe of: mate, sugar & salt (bellow link). As we were short on time (...and fermentation takes time), we did two batches: 10l in a loosely-covered demmyjohn and 5l spread into flip-top bottles to speed up the fermentation.
+	
+![Demmyjohn](/home/aliceinwonderland/Desktop/mate/Pics/Matebag.jpg)
+![Demmyjohn2](/home/aliceinwonderland/Desktop/mate/Pics/demmyjohn.jpg)
+
+In the 10l demmyjohn we put 500ml of kombucha-drained yeast and a kombucha scoby, letting it sit loosely-covered for 2-3 days.  
+
+![Demmyjohn with kombucha](/home/aliceinwonderland/Desktop/mate/Pics/Kombucha.jpg)
+
+The rest 5l we spread into flip-top bottles, everybody making their own bottle, putting different quantities and cocktails of fermentation cultures.
+
+![Bottles ready](/home/aliceinwonderland/Desktop/mate/Pics/bottles2.jpg)
+
+Meanwhile, as we had some more flip-top bottles and mason jars laying around, we made 7l of mate brew more. 
+
+### Day 1
+
+Yeast was eating the sugar and we had already some nice bubbling action on the surface of the demmyjohn. We decided to put the flip-top bottles outside to get higher temperature (outdoor temp. was 27-28C), covering them from direct sunlight.
+
+We had another bottling session adding water kefir, ginger bug and jun tea yeast. We also kept a 2.5l loosely-covered jar adding 150ml water kefir. Kefir should, in theory, introduce least taste while still making the mate well carbonated. 
+
+![Bottling](/home/aliceinwonderland/Desktop/mate/Pics/bottling.jpg)
+![Bottling1](/home/aliceinwonderland/Desktop/mate/Pics/bottling2.jpg)
+
+### Day 2
+
+Chilling and enjoying hiking around Soca valley :)...or just soldering Atari Punk Consoles!
+
+### Day 3
+
+On day 3 we bottled the 10l demmyjohn, adding local Soca valley herbs to the already fermenting mixture - _calamintha_,_ wild carrot_, _oregano_, _thyme_, _setrae_ & some _dry figs_ curtosy of Denisa Kera. Herbs could add flavor, but also even some extra fermentation cultures - here an explanation of the presence of lactobacilus bacteria on the leaves/plants...
+
+### Day 4 
+
+Waiting & playing around!
+
+### Day 5 
+
+Tasting session and voting with LEDs :). Winner was Mojca's Thymate bottle, mixing the kombucha-fermented big batch with thyme herbs.
+
+### Day 6 
+
+Another tasting session at the Open Saturday :).  
+
+### Post PIF 
+
+Here some receipts from the camp and feedback from other people (DIYBcn member + Dario). 
