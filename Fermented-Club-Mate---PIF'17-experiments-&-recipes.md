@@ -38,6 +38,7 @@ We had another bottling session adding water kefir, ginger bug and jun tea yeast
 
 Chilling and enjoying hiking around Soca valley :)...or just making Atari Punk Consoles!
 
+![Hiking](https://github.com/haho16/mateRecipes/blob/master/img/hiking.jpg)
 ![Atari Punk Console + Control voltage](https://github.com/haho16/mateRecipes/blob/master/img/Atari.jpg)
 
 ### Day 3
