@@ -43,7 +43,7 @@ Chilling and enjoying hiking around Soca valley :)...or just making Atari Punk C
 
 ### Day 3
 
-On day 3 we bottled the 10l demmyjohn, adding local Soca valley herbs to the already fermenting mixture - _calamintha_, _ wild carrot_, _oregano_, _thyme_, _setrae_ & some _dry figs_ curtosy of Denisa Kera. Herbs could add flavor, but also even some extra fermentation cultures - here [1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC547649/), [2](https://www.ncbi.nlm.nih.gov/pubmed/27108171) some info on the natural presence of lactobacilus bacteria on fruits' skin & plants...
+On day 3 we bottled the 10l demmyjohn, adding local Soca valley herbs to the already fermenting mixture - _calamintha_, _wild carrot_, _oregano_, _thyme_, _setrae_ & some _dry figs_ curtosy of Denisa Kera. Herbs could add flavor, but also even some extra fermentation cultures - here [1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC547649/), [2](https://www.ncbi.nlm.nih.gov/pubmed/27108171) some info on the natural presence of lactobacilus bacteria on fruits' skin & plants...
 
 ![Herbs](https://github.com/haho16/mateRecipes/blob/master/img/herbs.jpg)
 ![All was ready for tasting](https://github.com/haho16/mateRecipes/blob/master/img/tasting.ready.jpg)
@@ -64,8 +64,10 @@ Here some receipts from the camp and feedback from other people (DIYBcn member +
 [PIF Receipts](https://github.com/haho16/mateRecipes/blob/master/PIF.experiments.pdf)
 
 > I drank a bottle wilt AHAC KEFIR written on it. Quite some CO2 in it, so special procedure was needed to catch all the liquid. Dry, no detectable sourness, very strong aroma of mate, which lasted more than half an hour! This is quite something special, very lively feeling in the mouth! It seems water kefir interferes with mate aroma much less in comparison with kombucha or ginger bug (in the latter the ginger is very present, but very nice combination). Definitely something to work on. Some acidity will be nice, lemon juice for example.
+
 Dario 
 
 > Carbonation is great, but yeast leaves too much taste. 
+
 Esteban
  
