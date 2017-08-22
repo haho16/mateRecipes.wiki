@@ -45,21 +45,17 @@ Chilling and enjoying hiking around Soca valley :)...or just making Atari Punk C
 
 On day 3 we bottled the 10l demmyjohn, adding local Soca valley herbs to the already fermenting mixture - _calamintha_,_ wild carrot_, _oregano_, _thyme_, _setrae_ & some _dry figs_ curtosy of Denisa Kera. Herbs could add flavor, but also even some extra fermentation cultures - here [1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC547649/), [2](https://www.ncbi.nlm.nih.gov/pubmed/27108171) some info on the natural presence of lactobacilus bacteria on fruits' skin & plants...
 
-![Herbs](https://github.com/haho16/mateRecipes/blob/master/img/tasting.ready.jpg)
+![Herbs](https://github.com/haho16/mateRecipes/blob/master/img/herbs.jpg)
 ![All was ready for tasting](https://github.com/haho16/mateRecipes/blob/master/img/tasting.ready.jpg)
 
 ### Day 5 
 
 We finally decided to taste our batches. Most resulted very carbonated - in fact over carbonated...
 
-![Tasting](https://github.com/haho16/mateRecipes/blob/master/img/hiking.jpg)
-![Tasting1](https://github.com/haho16/mateRecipes/blob/master/img/hiking.jpg)
+![Tasting](https://github.com/haho16/mateRecipes/blob/master/img/Tasting.jpg)
+![Tasting1](https://github.com/haho16/mateRecipes/blob/master/img/Tasting2.jpg)
 
-We also did a tasting session and voting with LEDs :). Winner was Mojca's Thymate bottle, mixing the kombucha-fermented big batch with thyme herbs.
-
-### Day 6 
-
-Another tasting session at the Open Saturday :).  
+We also did a tasting session, rating which ones tasted the best :). Winner was Mojca's Thymate bottle, mixing the kombucha-fermented big batch with thyme herbs.  
 
 ### Post PIF 
 
