@@ -1,10 +1,8 @@
-## Fermented Club Mate - PIF'17 experiments & recipes
-
 ![Gingucha and the rest](https://github.com/haho16/mateRecipes/blob/master/img/bottles.jpg)
 
 Thanks to our fermentation connosseur Dario and the great collaboration of Kristijan, Mojca, Craig, Lio, Lava, Denisa, Ahac & Klemer, we had plenty of fruitful experiments with making naturally carbonated Club Mate. In fact, already coming to the camp, Dario welcomed me with some kombucha-fermented mate - fresh and well carbonated, but more kombucha-like than mate. Great first sign that we will have some fruitful PIF fermentation.
 
-This was our fementation pallitra. 
+This was our fementation pallitra: kefir, kombucha yeast, ginger bug & whey
 
 ![Our cultures: kefir, kombucha yeast, ginger bug & whey](https://github.com/haho16/mateRecipes/blob/master/img/cultures.jpg)
 
@@ -50,7 +48,7 @@ On day 3 we bottled the 10l demmyjohn, adding local Soca valley herbs to the alr
 
 ### Day 5 
 
-We finally decided to taste our batches. Most resulted very carbonated - in fact over carbonated...
+We finally decided to taste our batches. Most resulted very carbonated - even over-carbonated...so best is to open-close quickly in order to remove the overhead CO2 gathered inside the bottle.
 
 ![Tasting](https://github.com/haho16/mateRecipes/blob/master/img/Tasting.jpg)
 ![Tasting1](https://github.com/haho16/mateRecipes/blob/master/img/Tasting2.jpg)
